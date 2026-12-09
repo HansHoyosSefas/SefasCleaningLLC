@@ -2,7 +2,7 @@
 
 A simple, professional, mobile-friendly static website for **Sefas Cleaning, LLC**, a family-owned cleaning company serving Pender County, New Hanover County, Brunswick County, and Wilmington, NC.
 
-> **26 Years of Trust, Cleanliness, and Care.**
+> **Family-owned, serving coastal NC since 1998.**
 
 The production site is available at <https://www.sefascleaningllc.com/>.
 
@@ -18,8 +18,11 @@ The production site is available at <https://www.sefascleaningllc.com/>.
 
 - `index.html` contains the Home, About, and Services sections.
 - Navigation links scroll to sections on the home page; Contact opens `contact.html`.
-- Services are shown in an accordion, with only one service expanded at a time.
-- The contact form uses a `mailto:` fallback and does not require a server-side backend.
+- Services are shown in an accessible accordion and have individual detail pages.
+- Service-specific quote links preselect the service on the contact form.
+- The contact form uses a `mailto:` fallback; submitting opens the visitor's email app.
+- `sitemap.xml` and `robots.txt` provide basic search-engine discovery.
+- WebP image derivatives and responsive `srcset` values reduce image transfer size.
 
 ## Project structure
 
@@ -27,8 +30,11 @@ The production site is available at <https://www.sefascleaningllc.com/>.
 .
 ├── index.html
 ├── contact.html
+├── service detail pages
 ├── styles.css
 ├── script.js
+├── sitemap.xml
+├── robots.txt
 ├── README.md
 ├── CLAUDE.md
 ├── assets/
@@ -71,4 +77,4 @@ The form currently uses a `mailto:` fallback. To submit form entries to a hosted
 
 ## License
 
-© 2027 Sefas Cleaning, LLC. All rights reserved.
+© 2026 Sefas Cleaning, LLC. All rights reserved.

@@ -81,7 +81,10 @@
       },
       { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
     );
-    revealEls.forEach(function (el) { io.observe(el); });
+    revealEls.forEach(function (el) {
+      el.classList.add("reveal-pending");
+      io.observe(el);
+    });
   } else {
     // Fallback: just show everything
     revealEls.forEach(function (el) { el.classList.add("is-visible"); });
@@ -92,6 +95,21 @@
      Opening one closes the previous one.
   ---------------------------------------------------- */
   const accordionToggles = document.querySelectorAll(".accordion-toggle");
+  const setAccordionState = function (item, isOpen) {
+    const btn = item.querySelector(".accordion-toggle");
+    const panelId = btn && btn.getAttribute("aria-controls");
+    const panel = panelId ? document.getElementById(panelId) : item.querySelector(".accordion-panel");
+    if (btn) btn.setAttribute("aria-expanded", String(isOpen));
+    if (panel) {
+      panel.setAttribute("aria-hidden", String(!isOpen));
+      panel.inert = !isOpen;
+    }
+  };
+
+  document.querySelectorAll(".accordion-item").forEach(function (item) {
+    setAccordionState(item, item.classList.contains("is-open"));
+  });
+
   accordionToggles.forEach(function (btn) {
     btn.addEventListener("click", function () {
       const item = btn.closest(".accordion-item");
@@ -101,14 +119,13 @@
       // Close any other open item
       document.querySelectorAll(".accordion-item.is-open").forEach(function (open) {
         open.classList.remove("is-open");
-        const t = open.querySelector(".accordion-toggle");
-        if (t) t.setAttribute("aria-expanded", "false");
+        setAccordionState(open, false);
       });
 
       // Toggle the clicked one
       if (!wasOpen) {
         item.classList.add("is-open");
-        btn.setAttribute("aria-expanded", "true");
+        setAccordionState(item, true);
       }
     });
   });
@@ -165,6 +182,15 @@
   const status = document.getElementById("formStatus");
 
   if (form) {
+    const serviceSelect = form.querySelector('[name="Service-Interest"]');
+    const requestedService = new URLSearchParams(window.location.search).get("service");
+    if (serviceSelect && requestedService) {
+      const matchingOption = Array.from(serviceSelect.options).find(function (option) {
+        return option.value === requestedService;
+      });
+      if (matchingOption) serviceSelect.value = matchingOption.value;
+    }
+
     form.addEventListener("submit", function (e) {
       // If the form action is no longer mailto:, let it submit normally
       const action = form.getAttribute("action") || "";
@@ -202,7 +228,7 @@
 
       if (status) {
         status.textContent =
-          "Opening your email app… If nothing happens, please email info@sefascleaning.com directly.";
+          "Opening your email app… If nothing happens, please email info@sefascleaningllc.com directly.";
       }
     });
   }
