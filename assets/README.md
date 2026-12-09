@@ -15,7 +15,7 @@ All brand and content images for the site. Filenames are referenced from `index.
 | `service-post-construction.png` | Services accordion — Post Construction |
 | `service-commercial.png` | Services accordion — Commercial Cleaning |
 | `work-deck-halfclean.jpg` | Services accordion — Pressure Washing (no new image was provided) |
-| `service-window.png` | Services accordion — Window Cleaning |
+| `service-window.jpg` | Services accordion — Window Cleaning |
 | `service-gutter.png` | Services accordion — Gutter Cleaning |
 | `service-driveway.png` | Services accordion — Driveway Sealing & Resurfacing |
 | `service-yard.png` | Services accordion — Yard Work |
