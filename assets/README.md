@@ -8,7 +8,7 @@ All brand and content images for the site. Filenames are referenced from `index.
 |---|---|
 | `sefas-logo.png` | Navbar + footer (every page) |
 | `coastal-home.jpg` | Hero |
-| `team-roberto.jpg` | "Meet the Owners" card |
+| `meet-the-owners.jpg` | "Meet the Owners" card |
 | `work-residential-vacuum.jpg` | Services accordion — Residential Cleaning |
 | `service-deep.png` | Services accordion — Deep Cleaning |
 | `service-move-in-out.png` | Services accordion — Move In / Move Out |
