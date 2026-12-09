@@ -10,16 +10,16 @@ All brand and content images for the site. Filenames are referenced from the sit
 | `coastal-home.jpg` | Hero |
 | `meet-the-owners.jpg` | "Meet the Owners" card |
 | `work-residential-vacuum.jpg` | Home page accordion + Residential Cleaning page |
-| `service-deep.png` | Services accordion — Deep Cleaning |
-| `service-move-in-out.png` | Services accordion — Move In / Move Out |
-| `service-post-construction.png` | Services accordion — Post Construction |
-| `service-commercial.png` | Services accordion — Commercial Cleaning |
-| `work-deck-halfclean.jpg` | Services accordion — Pressure Washing (no new image was provided) |
+| `service-deep.png` | Home page accordion + Deep Cleaning page |
+| `service-move-in-out.png` | Home page accordion + Move In / Move Out page |
+| `service-post-construction.png` | Home page accordion + Post Construction page |
+| `service-commercial.png` | Home page accordion + Commercial Cleaning page |
+| `work-deck-halfclean.jpg` | Home page accordion + Pressure Washing page |
 | `service-window.jpg` | Home page accordion + Window Cleaning page |
-| `service-gutter.png` | Services accordion — Gutter Cleaning |
-| `service-driveway.png` | Services accordion — Driveway Sealing & Resurfacing |
-| `service-yard.png` | Services accordion — Yard Work |
-| `service-painting.png` | Services accordion — Interior & Exterior Painting |
+| `service-gutter.png` | Home page accordion + Gutter Cleaning page |
+| `service-driveway.png` | Home page accordion + Driveway Sealing & Resurfacing page |
+| `service-yard.png` | Home page accordion + Yard Work page |
+| `service-painting.png` | Home page accordion + Interior & Exterior Painting page |
 
 ## File guidelines
 
