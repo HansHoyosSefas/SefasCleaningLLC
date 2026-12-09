@@ -1,21 +1,21 @@
 # Assets
 
-All brand and content images for the site. Filenames are referenced from `index.html` — they must match exactly.
+All brand and content images for the site. Filenames are referenced from the site HTML — they must match exactly.
 
 ## Currently in use
 
-| File | Used on home page |
+| File | Used on site |
 |---|---|
 | `sefas-logo.png` | Navbar + footer (every page) |
 | `coastal-home.jpg` | Hero |
 | `meet-the-owners.jpg` | "Meet the Owners" card |
-| `work-residential-vacuum.jpg` | Services accordion — Residential Cleaning |
+| `work-residential-vacuum.jpg` | Home page accordion + Residential Cleaning page |
 | `service-deep.png` | Services accordion — Deep Cleaning |
 | `service-move-in-out.png` | Services accordion — Move In / Move Out |
 | `service-post-construction.png` | Services accordion — Post Construction |
 | `service-commercial.png` | Services accordion — Commercial Cleaning |
 | `work-deck-halfclean.jpg` | Services accordion — Pressure Washing (no new image was provided) |
-| `service-window.jpg` | Services accordion — Window Cleaning |
+| `service-window.jpg` | Home page accordion + Window Cleaning page |
 | `service-gutter.png` | Services accordion — Gutter Cleaning |
 | `service-driveway.png` | Services accordion — Driveway Sealing & Resurfacing |
 | `service-yard.png` | Services accordion — Yard Work |
