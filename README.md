@@ -2,7 +2,7 @@
 
 A simple, professional, mobile-friendly static website for **Sefas Cleaning, LLC**, a family-owned cleaning company serving Pender County, New Hanover County, Brunswick County, and Wilmington, NC.
 
-> **Family-owned, serving coastal NC since 1998.**
+> **Family-owned, serving coastal NC since 2000.**
 
 The production site is available at <https://www.sefascleaningllc.com/>.
 
