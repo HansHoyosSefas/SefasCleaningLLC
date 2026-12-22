@@ -180,16 +180,16 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 /* Keep the sticky header compact while preserving brand presence. */
-.site-header.scrolled .logo-img { height: 216px; }
+.site-header.scrolled .logo-img { height: 72px; }
 
 @media (max-width: 900px) {
   .logo-img { height: 264px; }
-  .site-header.scrolled .logo-img { height: 192px; }
+  .site-header.scrolled .logo-img { height: 64px; }
 }
 
 @media (max-width: 480px) {
   .logo-img { height: 216px; }
-  .site-header.scrolled .logo-img { height: 168px; }
+  .site-header.scrolled .logo-img { height: 56px; }
 }
 
 .header-nav {
