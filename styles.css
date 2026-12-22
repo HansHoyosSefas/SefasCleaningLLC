@@ -173,7 +173,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .logo:hover { color: var(--color-slate-deep); }
 
 .logo-img {
-  height: 112px;
+  height: 128px;
   width: auto;
   display: block;
   transition: height var(--transition);
@@ -181,16 +181,16 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* Shrink the logo once the user scrolls so the sticky bar
    doesn't consume too much screen height. */
-.site-header.scrolled .logo-img { height: 64px; }
+.site-header.scrolled .logo-img { height: 72px; }
 
 @media (max-width: 900px) {
-  .logo-img { height: 88px; }
-  .site-header.scrolled .logo-img { height: 64px; }
+  .logo-img { height: 104px; }
+  .site-header.scrolled .logo-img { height: 72px; }
 }
 
 @media (max-width: 480px) {
-  .logo-img { height: 72px; }
-  .site-header.scrolled .logo-img { height: 52px; }
+  .logo-img { height: 84px; }
+  .site-header.scrolled .logo-img { height: 60px; }
 }
 
 .header-nav {
@@ -737,7 +737,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .footer-logo {
-  height: 64px;
+  height: 76px;
   width: auto;
   background: #fff;
   padding: 0.5rem 0.9rem;
