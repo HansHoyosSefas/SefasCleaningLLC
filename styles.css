@@ -173,23 +173,23 @@ ul { margin: 0; padding: 0; list-style: none; }
 .logo:hover { color: var(--color-slate-deep); }
 
 .logo-img {
-  height: 112px;
+  height: 336px;
   width: auto;
   display: block;
   transition: height var(--transition);
 }
 
 /* Keep the sticky header compact while preserving brand presence. */
-.site-header.scrolled .logo-img { height: 72px; }
+.site-header.scrolled .logo-img { height: 216px; }
 
 @media (max-width: 900px) {
-  .logo-img { height: 88px; }
-  .site-header.scrolled .logo-img { height: 64px; }
+  .logo-img { height: 264px; }
+  .site-header.scrolled .logo-img { height: 192px; }
 }
 
 @media (max-width: 480px) {
-  .logo-img { height: 72px; }
-  .site-header.scrolled .logo-img { height: 56px; }
+  .logo-img { height: 216px; }
+  .site-header.scrolled .logo-img { height: 168px; }
 }
 
 .header-nav {
@@ -747,7 +747,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .footer-logo {
-  height: 96px;
+  height: 288px;
   width: auto;
   background: #fff;
   padding: 0.5rem 0.9rem;
