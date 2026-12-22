@@ -173,24 +173,23 @@ ul { margin: 0; padding: 0; list-style: none; }
 .logo:hover { color: var(--color-slate-deep); }
 
 .logo-img {
-  height: 256px;
+  height: 112px;
   width: auto;
   display: block;
   transition: height var(--transition);
 }
 
-/* Shrink the logo once the user scrolls so the sticky bar
-   doesn't consume too much screen height. */
-.site-header.scrolled .logo-img { height: 144px; }
+/* Keep the sticky header compact while preserving brand presence. */
+.site-header.scrolled .logo-img { height: 72px; }
 
 @media (max-width: 900px) {
-  .logo-img { height: 208px; }
-  .site-header.scrolled .logo-img { height: 144px; }
+  .logo-img { height: 88px; }
+  .site-header.scrolled .logo-img { height: 64px; }
 }
 
 @media (max-width: 480px) {
-  .logo-img { height: 168px; }
-  .site-header.scrolled .logo-img { height: 120px; }
+  .logo-img { height: 72px; }
+  .site-header.scrolled .logo-img { height: 56px; }
 }
 
 .header-nav {
@@ -369,15 +368,18 @@ ul { margin: 0; padding: 0; list-style: none; }
 .hero-media img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+  object-position: center;
 }
 
 @media (min-width: 900px) {
   .hero { text-align: left; padding: 4rem 0 6rem; }
   .hero-inner {
     max-width: var(--container);
-    grid-template-columns: 1fr 1.15fr;
-    gap: 3rem;
+    grid-template-columns: 1fr 1fr;
+    gap: 3.5rem;
   }
   .hero .hero-sub,
   .hero .trust-line { margin-left: 0; margin-right: 0; }
@@ -454,6 +456,14 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin: 0 auto;
   font-size: 1.05rem;
 }
+.page-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.page-hero-actions .btn { min-height: 44px; }
 
 /* Breadcrumbs */
 .breadcrumb {
@@ -737,7 +747,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .footer-logo {
-  height: 152px;
+  height: 96px;
   width: auto;
   background: #fff;
   padding: 0.5rem 0.9rem;
@@ -1263,14 +1273,9 @@ ul { margin: 0; padding: 0; list-style: none; }
   opacity: 1;
   transform: none;
 }
-.reveal.reveal-pending {
-  opacity: 0;
-  transform: translateY(14px);
-  transition: opacity 600ms ease, transform 600ms ease;
-}
-.reveal.is-visible {
+.reveal {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

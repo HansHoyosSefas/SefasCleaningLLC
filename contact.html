@@ -114,13 +114,8 @@
           </aside>
 
           <!--
-            FORM HANDLING NOTE:
-            GitHub Pages is static, so this form uses a mailto fallback by default.
-            To use a real form backend, sign up at https://formspree.io and:
-              1. Replace action="mailto:info@sefascleaningllc.com"
-                 with action="https://formspree.io/f/YOUR_FORM_ID"
-              2. Remove the enctype="text/plain" attribute below
-              3. Remove the JS mailto handler in script.js (the "quoteForm" submit listener)
+            This open-standard mailto form opens the visitor's email app.
+            It does not send or store data through a third-party service.
           -->
           <form id="quoteForm" class="contact-form reveal"
                 action="mailto:info@sefascleaningllc.com"
@@ -165,8 +160,8 @@
               <textarea id="message" name="Message" rows="5" required></textarea>
             </div>
 
-            <button type="submit" class="btn btn-primary">Send Message</button>
-            <p class="form-help">Submitting opens your email app so you can send your quote request.</p>
+            <button type="submit" class="btn btn-primary">Open Email App</button>
+            <p class="form-help">This opens your email app with the request prepared. Your quote is not submitted until you send the email.</p>
             <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>

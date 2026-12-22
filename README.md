@@ -66,14 +66,11 @@ The GitHub Actions workflow at `.github/workflows/azure-static-web-apps-green-mu
 - The site is plain HTML, CSS, and JavaScript, so the workflow skips the app build.
 - The Azure deployment token is read from the GitHub Actions secret `AZURE_STATIC_WEB_APPS_API_TOKEN_GREEN_MUD_064E6AE0F`. Keep its value in GitHub Secrets; do not commit it to the repository.
 
-## Contact form backend
+## Contact form
 
-The form currently uses a `mailto:` fallback. To submit form entries to a hosted form service such as Formspree:
+The contact form uses the open `mailto:` standard. It prepares the visitor's quote request in their own email app and does not send or store data through a third-party form service.
 
-1. Create a form and get its endpoint.
-2. Replace the form's `mailto:` action in `contact.html` with the service endpoint.
-3. Remove `enctype="text/plain"` from the form.
-4. Update the `quoteForm` submit handler in `script.js` so it allows the form to submit to that endpoint.
+The visitor must send the prepared email for the request to be delivered. The browser status text clearly explains that no submission is confirmed by the website itself.
 
 ## License
 

@@ -16,21 +16,46 @@
   const menu = document.getElementById("navMenu");
 
   if (toggle && menu) {
+    const closeMenu = function (returnFocus) {
+      const wasOpen = menu.classList.contains("open");
+      menu.classList.remove("open");
+      toggle.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      if (wasOpen && returnFocus) toggle.focus();
+    };
+
     toggle.addEventListener("click", function () {
       const isOpen = menu.classList.toggle("open");
       toggle.classList.toggle("open", isOpen);
       toggle.setAttribute("aria-expanded", String(isOpen));
+      if (isOpen) {
+        const firstLink = menu.querySelector("a");
+        if (firstLink) firstLink.focus();
+      }
     });
 
-    // Close mobile menu when a link is tapped
     menu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
-        if (menu.classList.contains("open")) {
-          menu.classList.remove("open");
-          toggle.classList.remove("open");
-          toggle.setAttribute("aria-expanded", "false");
-        }
+        closeMenu(false);
       });
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && menu.classList.contains("open")) {
+        closeMenu(true);
+      }
+    });
+
+    document.addEventListener("click", function (event) {
+      if (menu.classList.contains("open") &&
+          !menu.contains(event.target) &&
+          !toggle.contains(event.target)) {
+        closeMenu(false);
+      }
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth >= 900) closeMenu(false);
     });
   }
 
@@ -65,29 +90,6 @@
         }
       });
     });
-  }
-
-  /* ---------- Reveal-on-scroll animations ---------- */
-  const revealEls = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window && revealEls.length) {
-    const io = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-    );
-    revealEls.forEach(function (el) {
-      el.classList.add("reveal-pending");
-      io.observe(el);
-    });
-  } else {
-    // Fallback: just show everything
-    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
   /* ---------- Services accordion ----------
@@ -174,10 +176,7 @@
     }
   }
 
-  /* ---------- Contact form mailto fallback ----------
-     NOTE: Remove this listener when switching to Formspree (or another
-     real form backend). See the comment in index.html above the form.
-  ------------------------------------------------------ */
+  /* ---------- Open-standard mailto quote form ---------- */
   const form = document.getElementById("quoteForm");
   const status = document.getElementById("formStatus");
 
