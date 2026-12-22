@@ -19,7 +19,6 @@ Each `*-1600.webp` image also has an `*-800.webp` variant used in responsive `sr
 | `work-deck-halfclean-1600.webp` | Home page accordion + Pressure Washing page |
 | `service-window-1600.webp` | Home page accordion + Window Cleaning page |
 | `service-gutter-1600.webp` | Home page accordion + Gutter Cleaning page |
-| `service-driveway-1600.webp` | Home page accordion + Driveway Sealing & Resurfacing page |
 | `service-yard-1600.webp` | Home page accordion + Yard Work page |
 | `service-painting-1600.webp` | Home page accordion + Interior & Exterior Painting page |
 
